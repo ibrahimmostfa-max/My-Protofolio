@@ -729,15 +729,22 @@ header nav .icons a:hover {
     header nav .icons {
         gap: 15px;
         align-items: center;
+        margin-left: auto;
+        display: flex;
+    }
+    header nav{
+        justify-content: space-between;
     }
     header nav .icons a {
         font-size: 20px;
+        order: 1;
     }
     header nav .logo img {
         width: 130px;
     }
     .icon_menu {
-        margin-left: 20px;
+        /* margin-left: 0; */
+        order: 2;
     }
     header nav .links {
         width: 100%;
