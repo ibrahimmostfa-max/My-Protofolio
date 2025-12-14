@@ -18,11 +18,11 @@ const THEME_KEY = 'portfolio_theme'; // 'dark' or 'light'
 function applyTheme(theme) {
   if (theme === 'light') {
     htmlBody.classList.add('light');
-    themeToggleBtn.innerHTML = <i class="fa-solid fa-sun"></i>;
+    themeToggleBtn.innerHTML = '<i class="fa-solid fa-sun"></i>';
     themeToggleBtn.title = "Switch to dark";
   } else {
     htmlBody.classList.remove('light');
-    themeToggleBtn.innerHTML = <i class="fa-solid fa-moon"></i>;
+    themeToggleBtn.innerHTML = '<i class="fa-solid fa-moon"></i>';
     themeToggleBtn.title = "Switch to light";
   }
   localStorage.setItem(THEME_KEY, theme);
@@ -50,4 +50,5 @@ document.querySelectorAll('#nav_links a').forEach(a => {
   a.addEventListener('click', () => {
     if (nav_Links.classList.contains('active')) nav_Links.classList.remove('active');
   });
+
 });
